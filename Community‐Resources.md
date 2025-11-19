@@ -27,8 +27,7 @@ The largest and most active HIMS support community with:
 - No censorship of critical perspectives
 
 **How to use:**
-- Read without registering
-- Register for anonymous posting
+- Register for anonymous posting/forum review
 - Search for your specific situation
 - Ask questions
 - Share your experience to help others
