@@ -1,0 +1,203 @@
+# What is the FAA HIMS Program?
+
+## Overview
+
+The **Human Intervention Motivation Study (HIMS)** is an FAA program established in 1973 to help **pilots and air traffic controllers** with substance abuse or certain mental health issues return to their aviation careers. While intended to support recovery, many participants report significant challenges with the program's implementation, cost, and duration.
+
+## Critical Perspectives on HIMS
+
+### Community Experiences
+
+The HIMS program has generated significant discussion in the aviation community:
+
+- **[hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ - Thousands of pilots sharing real HIMS experiences, both positive and negative
+- **[himsnightmare.com](https://himsnightmare.com)** - Critical analysis of program issues
+- **[pilotsforhimsreform.org](https://pilotsforhimsreform.org)** - Advocacy for program improvements
+- **[karlenepetitt.com](https://karlenepetitt.com)** & **[karlenepetitt.blogspot.com](https://karlenepetitt.blogspot.com)** - Aviation safety advocate's perspective on HIMS
+
+### Discussion Forums
+
+Active HIMS discussions on:
+- **[Pilots of America Medical Forum](https://www.pilotsofamerica.com/community/forums/medical-topics.16/)** - Medical certification discussions
+- **[Reddit r/flying](https://www.reddit.com/r/flying/)** - Search "HIMS" for pilot experiences
+- **[Reddit r/ATC](https://www.reddit.com/r/ATC/)** - Air traffic controller perspectives
+
+### Critical YouTube Videos
+
+**Must-watch exposés on HIMS issues:**
+
+1. **Monica Richardson & Mike Danford - HIMS Discussion**
+   https://www.youtube.com/watch?v=utKRZv8PTfc
+   - Critical analysis of HIMS program problems
+   - Real pilot experiences and industry concerns
+
+2. **FAA HIMS Extortion Series**
+   - Part 1: https://www.youtube.com/watch?v=3IQN6Glm1F0
+   - Part 2: https://www.youtube.com/watch?v=rZUBmsOUoRA
+   - Part 3: https://www.youtube.com/watch?v=Vu6YseT1p5w
+   - Documenting financial burdens and questionable practices
+
+3. **Karlene Petitt - Delta Whistleblower Interview**
+   https://www.youtube.com/watch?v=QUrKlToVzls
+   - Aviation safety whistleblower testimony
+   - Industry retaliation and the cost of speaking up
+
+4. **Doug Greene - Redacted Interview**
+   https://www.youtube.com/watch?v=mDQx75Z7510
+   - Aviation industry insider perspectives
+
+**Search YouTube for:** "FAA HIMS extortion", "HIMS program problems", "Karlene Petitt whistleblower", "Pilot HIMS nightmare"
+
+## Who HIMS Applies To
+
+### Aviation Professionals Covered:
+- **Commercial airline pilots** (ATP certificate holders)
+- **Air traffic controllers** (FAA and contract)
+- **Corporate/charter pilots**
+- **Flight instructors** (in some cases)
+- **Aviation safety inspectors**
+
+### Triggering Events:
+- DUI/DWI arrest or conviction
+- Failed FAA drug or alcohol test
+- Self-disclosure of substance use
+- Employer-reported substance issues
+- Positive pre-employment drug test
+- Mental health hospitalizations
+- Psychiatric medication use (certain types)
+- Suicide attempts or ideation
+
+## How HIMS Works
+
+### 1. Identification
+Issue comes to FAA attention through:
+- Self-disclosure
+- Employer report
+- Failed test
+- DUI conviction
+- Random testing
+
+### 2. Evaluation
+- HIMS AME assessment
+- Psychiatric evaluation
+- Neuropsychological testing
+- Substance abuse assessment
+- Complete medical history
+
+### 3. Treatment
+- **Inpatient:** 30-90 days residential treatment
+- **Intensive Outpatient (IOP):** 3+ hours, 3+ days/week
+- **Aftercare:** Ongoing counseling
+- **Recovery meetings:** AA, SMART Recovery, etc.
+
+### 4. Special Issuance Medical Certificate
+Your medical certificate with conditions:
+- Random drug/alcohol testing (14-24+ tests/year)
+- Recovery program participation
+- Regular HIMS AME visits
+- Psychiatric follow-up
+- Documentation requirements
+
+### 5. Monitoring Period
+Typically **2-5+ years** of intensive monitoring
+
+### 6. Step-Down
+Gradual reduction of monitoring (if achieved)
+
+## Program Duration & Costs
+
+### Timeline:
+- **Minimum:** 2 years active monitoring
+- **Typical:** 3-5 years
+- **Complex cases:** 5-10 years
+- **Some requirements:** Lifetime
+
+### Total Costs:
+**$15,000 - $50,000+** including:
+- Treatment: $5,000-20,000
+- Testing: $3,000-8,000/year
+- HIMS AME: $2,000-5,000/year
+- Evaluations: $2,000-10,000
+- Lost income: Varies significantly
+
+*See [HIMS Costs](HIMS-Costs) for detailed breakdown*
+
+**Discuss real costs on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)**
+
+## Controversy & Reform Efforts
+
+### Common Concerns:
+- **Cost burden** - Many pilots face financial ruin
+- **Program length** - Years of monitoring even for single incidents
+- **Inconsistent application** - Different AMEs, different standards
+- **Career destruction** - Many never return to flying
+- **Mental health stigma** - Pilots avoid seeking help
+- **Lack of oversight** - Limited FAA accountability
+- **One-size-fits-all** - Same program for vastly different issues
+
+### Reform Advocacy:
+- **[Pilots for HIMS Reform](https://pilotsforhimsreform.org)** - Working to improve the program
+- **Aviation advocacy groups** - Pushing for changes
+- **Congressional attention** - Some lawmakers examining program
+
+### Critical Resources:
+- **[Karlene Petitt's advocacy work](https://karlenepetitt.com)** - Aviation safety whistleblower
+- **[HIMS Nightmare documentation](https://himsnightmare.com)** - Program issues exposed
+- **Community discussions on [hims-victims forum](https://hims-victims.freeforums.net)** - Real experiences
+
+## Success Rate
+
+### FAA Claims:
+- 85%+ "success rate" for program completion
+
+### Reality per Community Reports:
+- Many pilots never return to flying due to cost
+- Some complete program but can't afford to maintain
+- Career changes often more viable than HIMS completion
+- See discussions on [hims-victims.freeforums.net](https://hims-victims.freeforums.net) for real outcomes
+
+## Alternative Programs
+
+### FADAP (Flight Attendants):
+Flight attendants have a separate program - see [faahimsprogram.com](https://faahimsprogram.com) for comparisons
+
+## Additional Resources
+
+### Essential Reading:
+- **[hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ - Real pilot experiences (PRIMARY RESOURCE)
+- **[aeromedicalcompass.org](https://aeromedicalcompass.org)** - Aviation medical guidance
+- **[Pilots of America forums](https://www.pilotsofamerica.com)** - Active discussions
+- **[faahimsprogram.com](https://faahimsprogram.com)** - Program information
+
+### Reddit Communities:
+- **[r/flying](https://www.reddit.com/r/flying/)** - 200,000+ pilot community
+- **[r/ATC](https://www.reddit.com/r/ATC/)** - Controller community
+- Search "HIMS" within these subreddits for real experiences
+
+## Related Wiki Pages
+
+- [Finding a HIMS AME](Finding-HIMS-AME)
+- [HIMS Timeline](HIMS-Timeline)
+- [HIMS Costs](HIMS-Costs)
+- [Community Resources](Community-Resources)
+- [Legal Rights](Legal-Rights)
+- [FAQ](FAQ)
+
+---
+
+## 🌐 Get Support
+
+**Primary Community:** [hims-victims.freeforums.net](https://hims-victims.freeforums.net) - Anonymous posting, thousands of real experiences
+
+**Additional Forums:**
+- [Pilots of America](https://www.pilotsofamerica.com)
+- [Reddit r/flying](https://www.reddit.com/r/flying)
+- [GitHub Discussions](https://github.com/faahims-hims-victims/faahims.rehab/discussions)
+
+**Advocacy:**
+- [Pilots for HIMS Reform](https://pilotsforhimsreform.org)
+- [Karlene Petitt](https://karlenepetitt.com)
+
+---
+
+**Keywords:** FAA HIMS program, what is HIMS, HIMS requirements, pilot substance abuse, air traffic controller recovery, HIMS victims, HIMS reform, aviation medical certification, HIMS nightmare, HIMS costs, HIMS extortion, pilot DUI, Karlene Petitt, Monica Richardson, aviation safety whistleblower
