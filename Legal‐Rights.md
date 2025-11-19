@@ -168,7 +168,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - ⚠️ **Lobby/elevator behavior monitored** - Hotel staff asked to observe and report
 - ⚠️ **Van/transport drivers questioned** - "How did the pilot seem?" "Any concerns?"
 
-**Fabrications and setup:**
+**Fabrications and set up:**
 - ⚠️ **Hotel staff "reports" fabricated** - Incidents that never happened suddenly documented
 - ⚠️ **Crew member "concerns" manufactured** - Other pilots pressured to report you, even without basis
 - ⚠️ **Bar/restaurant incidents invented** - "Staff said you were drinking" (you weren't there or weren't drinking)
