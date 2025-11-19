@@ -12,7 +12,7 @@ The largest and most active HIMS support community with:
 - **Cost discussions and financial strategies** openly shared
 - Success stories and warnings
 - Anonymous posting available
-- Safe space to share without judgment
+- Space to share without judgment
 - **This is where pilots actually share what works and what doesn't**
 
 **Searchable Version:** [faahims.rehab](https://faahims.rehab)
