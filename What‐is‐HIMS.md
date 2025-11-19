@@ -22,31 +22,58 @@ Active HIMS discussions on:
 - **[Reddit r/flying](https://www.reddit.com/r/flying/)** - Search "HIMS" for pilot experiences
 - **[Reddit r/ATC](https://www.reddit.com/r/ATC/)** - Air traffic controller perspectives
 
-### Critical YouTube Videos
+### Critical YouTube Videos - Must Watch
 
-**Must-watch exposés on HIMS issues:**
+**Essential viewing for understanding HIMS issues:**
 
 1. **Monica Richardson & Mike Danford - HIMS Discussion**
    https://www.youtube.com/watch?v=utKRZv8PTfc
    - Critical analysis of HIMS program problems
    - Real pilot experiences and industry concerns
+   - Discussion of financial burdens and program issues
 
-2. **FAA HIMS Extortion Series**
-   - Part 1: https://www.youtube.com/watch?v=3IQN6Glm1F0
-   - Part 2: https://www.youtube.com/watch?v=rZUBmsOUoRA
-   - Part 3: https://www.youtube.com/watch?v=Vu6YseT1p5w
-   - Documenting financial burdens and questionable practices
+2. **FAA HIMS Extortion Series** (3-part exposé)
+   - **Part 1:** https://www.youtube.com/watch?v=3IQN6Glm1F0
+   - **Part 2:** https://www.youtube.com/watch?v=rZUBmsOUoRA
+   - **Part 3:** https://www.youtube.com/watch?v=Vu6YseT1p5w
+   - Documenting financial burdens on pilots
+   - Questionable testing requirements and costs
+   - Pilot testimonials about program expenses
 
-3. **Karlene Petitt - Delta Whistleblower Interview**
+3. **Karlene Petitt - Delta Whistleblower on Redacted**
    https://www.youtube.com/watch?v=QUrKlToVzls
+   - **Host:** Clayton Morris (Redacted)
    - Aviation safety whistleblower testimony
    - Industry retaliation and the cost of speaking up
+   - Mental health stigma in aviation
+   - Importance of pilot advocacy
 
 4. **Doug Greene - Redacted Interview**
    https://www.youtube.com/watch?v=mDQx75Z7510
+   - **Channel:** Redacted (Clayton Morris)
    - Aviation industry insider perspectives
+   - Critical analysis of FAA practices
 
-**Search YouTube for:** "FAA HIMS extortion", "HIMS program problems", "Karlene Petitt whistleblower", "Pilot HIMS nightmare"
+5. **The Pilots Pandemic - Paul Vallone**
+   https://www.youtube.com/@pilotspandemic
+   - Pilot rights advocacy channel
+   - Industry accountability discussions
+   - Career protection strategies
+   - Search channel for HIMS-related content
+
+**Additional YouTube searches:**
+- "FAA HIMS extortion"
+- "HIMS program problems"
+- "Karlene Petitt whistleblower"
+- "Pilot HIMS nightmare"
+- "Pilots Pandemic FAA"
+- "Paul Vallone aviation"
+- "Monica Richardson HIMS"
+- "Mike Danford FAA"
+
+**Discuss these videos on:** [hims-victims.freeforums.net](https://hims-victims.freeforums.net)
+
+---
 
 ## Who HIMS Applies To
 
@@ -134,16 +161,24 @@ Gradual reduction of monitoring (if achieved)
 - **Mental health stigma** - Pilots avoid seeking help
 - **Lack of oversight** - Limited FAA accountability
 - **One-size-fits-all** - Same program for vastly different issues
+- **Financial incentives** - Questions about profit motives in testing/treatment
 
 ### Reform Advocacy:
+
+**Organizations fighting for change:**
 - **[Pilots for HIMS Reform](https://pilotsforhimsreform.org)** - Working to improve the program
-- **Aviation advocacy groups** - Pushing for changes
+- **Aviation advocacy groups** - Pushing for legislative changes
 - **Congressional attention** - Some lawmakers examining program
 
+**Key Advocates:**
+- **[Karlene Petitt](https://karlenepetitt.com)** - Aviation safety whistleblower and reform advocate
+- **[Paul Vallone (The Pilots Pandemic)](https://www.youtube.com/@pilotspandemic)** - Pilot rights advocacy
+- **Community voices on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)** - Grassroots advocacy
+
 ### Critical Resources:
-- **[Karlene Petitt's advocacy work](https://karlenepetitt.com)** - Aviation safety whistleblower
 - **[HIMS Nightmare documentation](https://himsnightmare.com)** - Program issues exposed
-- **Community discussions on [hims-victims forum](https://hims-victims.freeforums.net)** - Real experiences
+- **[hims-victims forum](https://hims-victims.freeforums.net)** - Real pilot experiences and warnings
+- **YouTube exposés** - See videos above
 
 ## Success Rate
 
@@ -154,6 +189,7 @@ Gradual reduction of monitoring (if achieved)
 - Many pilots never return to flying due to cost
 - Some complete program but can't afford to maintain
 - Career changes often more viable than HIMS completion
+- High dropout rate due to financial burden
 - See discussions on [hims-victims.freeforums.net](https://hims-victims.freeforums.net) for real outcomes
 
 ## Alternative Programs
@@ -163,16 +199,25 @@ Flight attendants have a separate program - see [faahimsprogram.com](https://faa
 
 ## Additional Resources
 
-### Essential Reading:
+### Essential Communities:
 - **[hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ - Real pilot experiences (PRIMARY RESOURCE)
-- **[aeromedicalcompass.org](https://aeromedicalcompass.org)** - Aviation medical guidance
 - **[Pilots of America forums](https://www.pilotsofamerica.com)** - Active discussions
+- **[Reddit r/flying](https://www.reddit.com/r/flying/)** - 200,000+ pilot community
+- **[Reddit r/ATC](https://www.reddit.com/r/ATC/)** - Controller community
+
+### Information Sites:
+- **[aeromedicalcompass.org](https://aeromedicalcompass.org)** - Aviation medical guidance
 - **[faahimsprogram.com](https://faahimsprogram.com)** - Program information
 
-### Reddit Communities:
-- **[r/flying](https://www.reddit.com/r/flying/)** - 200,000+ pilot community
-- **[r/ATC](https://www.reddit.com/r/ATC/)** - Controller community
-- Search "HIMS" within these subreddits for real experiences
+### Advocacy & Reform:
+- **[pilotsforhimsreform.org](https://pilotsforhimsreform.org)** - Reform organization
+- **[karlenepetitt.com](https://karlenepetitt.com)** - Whistleblower advocate
+- **[himsnightmare.com](https://himsnightmare.com)** - Critical analysis
+
+### YouTube Channels:
+- **The Pilots Pandemic** - https://www.youtube.com/@pilotspandemic
+- **Redacted** - Search for aviation safety segments
+- **Karlene Petitt interviews** - Various channels
 
 ## Related Wiki Pages
 
@@ -187,17 +232,27 @@ Flight attendants have a separate program - see [faahimsprogram.com](https://faa
 
 ## 🌐 Get Support
 
-**Primary Community:** [hims-victims.freeforums.net](https://hims-victims.freeforums.net) - Anonymous posting, thousands of real experiences
+**Primary Community:** [hims-victims.freeforums.net](https://hims-victims.freeforums.net) ⭐
+- Anonymous posting
+- Thousands of real experiences
+- HIMS AME reviews
+- Cost discussions
+- Peer support
 
 **Additional Forums:**
 - [Pilots of America](https://www.pilotsofamerica.com)
 - [Reddit r/flying](https://www.reddit.com/r/flying)
 - [GitHub Discussions](https://github.com/faahims-hims-victims/faahims.rehab/discussions)
 
-**Advocacy:**
-- [Pilots for HIMS Reform](https://pilotsforhimsreform.org)
-- [Karlene Petitt](https://karlenepetitt.com)
+**Advocacy & Reform:**
+- [Pilots for HIMS Reform](https://pilotsforhimsreform.org) - Support reform efforts
+- [Karlene Petitt](https://karlenepetitt.com) - Aviation safety advocacy
+- [The Pilots Pandemic](https://www.youtube.com/@pilotspandemic) - Pilot rights
+
+**Critical Analysis:**
+- [HIMS Nightmare](https://himsnightmare.com)
+- YouTube exposés (links above)
 
 ---
 
-**Keywords:** FAA HIMS program, what is HIMS, HIMS requirements, pilot substance abuse, air traffic controller recovery, HIMS victims, HIMS reform, aviation medical certification, HIMS nightmare, HIMS costs, HIMS extortion, pilot DUI, Karlene Petitt, Monica Richardson, aviation safety whistleblower
+**Keywords:** FAA HIMS program, what is HIMS, HIMS requirements, pilot substance abuse, air traffic controller recovery, HIMS victims, HIMS reform, aviation medical certification, HIMS nightmare, HIMS costs, HIMS extortion, pilot DUI, Karlene Petitt, Monica Richardson, Paul Vallone, Pilots Pandemic, aviation safety whistleblower, HIMS AME, Special Issuance, pilot rights
