@@ -1967,53 +1967,53 @@ Many airlines have union pilots serve as HIMS monitors/sponsors. This creates:
 
 ---
 
-### **Questions to Ask Prospective Aviation Attorney:**
+## Questions to Ask Prospective Aviation Attorney
 
-**Experience questions:**
+### Experience Questions
 1. "How many HIMS cases have you personally handled?"
 2. "What's your success rate with HIMS cases?"
 3. "Specific experience with [my type of case - DUI, substance, mental health, targeting]?"
 4. "Are you familiar with my region's FAA office and their practices?"
 5. "Have you done NTSB appeals? How many? Success rate?"
 6. "Do you understand the 'shall issue' standard and Part 67?"
-7. **"Have you kept pilots OUT of HIMS? How many?"**
-8. **"Experience with targeting/surveillance/fabrication cases?"**
+7. "Have you kept pilots OUT of HIMS? How many?"
+8. "Experience with targeting/surveillance/fabrication cases?"
 
-**Approach and strategy:**
+### Approach and Strategy
 9. "How would you approach my specific case?"
 10. "What's realistic outcome I should expect?"
 11. "What's realistic timeline for resolution?"
 12. "How do you work with HIMS AMEs?"
 13. "Will you help me choose/evaluate HIMS AME?"
 14. "Experience dealing with FAA retaliation?"
-15. **"Will you fight aggressively or recommend cooperation?"**
-16. **"Do you do strategic information management with HIMS gossip network?"**
-17. **"Will you investigate company allegations or accept them at face value?"**
-18. **"Do you have investigator resources to gather evidence?"**
+15. "Will you fight aggressively or recommend cooperation?"
+16. "Do you do strategic information management with HIMS gossip network?"
+17. "Will you investigate company allegations or accept them at face value?"
+18. "Do you have investigator resources to gather evidence?"
 
-**Costs (critical to understand upfront):**
+### Costs (Critical to Understand Upfront)
 19. "What are your hourly rates?"
 20. "Is a retainer required? How much?"
 21. "What's estimated total cost for my case?"
 22. "Are payment plans available?"
 23. "What's included vs. additional charges?"
 24. "Do you bill for phone calls, emails?"
-25. **"Additional costs for investigation/subpoenas/depositions?"**
+25. "Additional costs for investigation/subpoenas/depositions?"
 
-**Communication and process:**
+### Communication and Process
 26. "How often will we communicate?"
 27. "What's your typical response time for questions?"
 28. "Who will actually work on my case (you or associate)?"
 29. "How do you keep clients informed of progress?"
 30. "Will you be available for emergencies?"
 
-**Conflict check:**
-31. **"Do you have ANY financial relationship with [my airline]?"**
-32. **"Have you EVER represented [my airline]?"**
-33. **"Any conflicts of interest I should know about?"**
-34. **"Will you sign conflict of interest disclosure?"**
+### Conflict Check
+31. "Do you have ANY financial relationship with [my airline]?"
+32. "Have you EVER represented [my airline]?"
+33. "Any conflicts of interest I should know about?"
+34. "Will you sign conflict of interest disclosure?"
 
-**Take detailed notes. Compare multiple attorneys. Discuss on [hims-victims.freeforums.net](https://hims-victims.freeforums.net).**
+**Take detailed notes. Compare multiple attorneys. Discuss on hims-victims.freeforums.net.**
 
 ---
 
