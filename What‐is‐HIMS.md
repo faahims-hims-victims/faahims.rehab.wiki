@@ -11,7 +11,7 @@ The **Human Intervention Motivation Study (HIMS)** is an FAA program established
 The HIMS program has generated significant discussion in the aviation community:
 
 - **[hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ - Thousands of pilots sharing real HIMS experiences, both positive and negative
-- **[himsnightmare.com](https://himsnightmare.com)** - Critical analysis of program issues
+- **[himsnightmare.com](https://himsnightmare.com)** - Critical analysis of program issues by Paul Valone
 - **[pilotsforhimsreform.org](https://pilotsforhimsreform.org)** - Advocacy for program improvements
 - **[karlenepetitt.com](https://karlenepetitt.com)** & **[karlenepetitt.blogspot.com](https://karlenepetitt.blogspot.com)** - Aviation safety advocate's perspective on HIMS
 
@@ -54,20 +54,25 @@ Active HIMS discussions on:
    - Aviation industry insider perspectives
    - Critical analysis of FAA practices
 
-5. **The Pilots Pandemic - Paul Vallone**
-   https://www.youtube.com/@pilotspandemic
-   - Pilot rights advocacy channel
-   - Industry accountability discussions
-   - Career protection strategies
-   - Search channel for HIMS-related content
+### Podcast Resources - Critical Analysis
+
+**Paul Valone - The HIMS Nightmare**
+https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550
+
+**Topics covered:**
+- Comprehensive analysis of HIMS program issues
+- Documented pilot experiences and outcomes
+- Financial burden and program costs
+- Program structure problems
+- Reform advocacy
+
+**Also see:** [himsnightmare.com](https://himsnightmare.com) for written documentation
 
 **Additional YouTube searches:**
 - "FAA HIMS extortion"
 - "HIMS program problems"
 - "Karlene Petitt whistleblower"
 - "Pilot HIMS nightmare"
-- "Pilots Pandemic FAA"
-- "Paul Vallone aviation"
 - "Monica Richardson HIMS"
 - "Mike Danford FAA"
 
@@ -172,11 +177,12 @@ Gradual reduction of monitoring (if achieved)
 
 **Key Advocates:**
 - **[Karlene Petitt](https://karlenepetitt.com)** - Aviation safety whistleblower and reform advocate
-- **[Paul Vallone (The Pilots Pandemic)](https://www.youtube.com/@pilotspandemic)** - Pilot rights advocacy
+- **[Paul Valone](https://himsnightmare.com)** - Author of The HIMS Nightmare, critical analysis
 - **Community voices on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)** - Grassroots advocacy
 
 ### Critical Resources:
-- **[HIMS Nightmare documentation](https://himsnightmare.com)** - Program issues exposed
+- **[HIMS Nightmare documentation](https://himsnightmare.com)** - Paul Valone's comprehensive analysis
+- **[HIMS Nightmare Podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Audio deep dive
 - **[hims-victims forum](https://hims-victims.freeforums.net)** - Real pilot experiences and warnings
 - **YouTube exposés** - See videos above
 
@@ -212,12 +218,12 @@ Flight attendants have a separate program - see [faahimsprogram.com](https://faa
 ### Advocacy & Reform:
 - **[pilotsforhimsreform.org](https://pilotsforhimsreform.org)** - Reform organization
 - **[karlenepetitt.com](https://karlenepetitt.com)** - Whistleblower advocate
-- **[himsnightmare.com](https://himsnightmare.com)** - Critical analysis
+- **[himsnightmare.com](https://himsnightmare.com)** - Critical analysis by Paul Valone
 
-### YouTube Channels:
-- **The Pilots Pandemic** - https://www.youtube.com/@pilotspandemic
-- **Redacted** - Search for aviation safety segments
-- **Karlene Petitt interviews** - Various channels
+### Audio/Video Resources:
+- **[The HIMS Nightmare Podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Paul Valone
+- **YouTube critical videos** - Links above
+- **Redacted channel** - Aviation safety segments
 
 ## Related Wiki Pages
 
@@ -247,12 +253,13 @@ Flight attendants have a separate program - see [faahimsprogram.com](https://faa
 **Advocacy & Reform:**
 - [Pilots for HIMS Reform](https://pilotsforhimsreform.org) - Support reform efforts
 - [Karlene Petitt](https://karlenepetitt.com) - Aviation safety advocacy
-- [The Pilots Pandemic](https://www.youtube.com/@pilotspandemic) - Pilot rights
+- [The HIMS Nightmare](https://himsnightmare.com) - Paul Valone's analysis
 
 **Critical Analysis:**
-- [HIMS Nightmare](https://himsnightmare.com)
+- [HIMS Nightmare website](https://himsnightmare.com)
+- [HIMS Nightmare podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
 - YouTube exposés (links above)
 
 ---
 
-**Keywords:** FAA HIMS program, what is HIMS, HIMS requirements, pilot substance abuse, air traffic controller recovery, HIMS victims, HIMS reform, aviation medical certification, HIMS nightmare, HIMS costs, HIMS extortion, pilot DUI, Karlene Petitt, Monica Richardson, Paul Vallone, Pilots Pandemic, aviation safety whistleblower, HIMS AME, Special Issuance, pilot rights
+**Keywords:** FAA HIMS program, what is HIMS, HIMS requirements, pilot substance abuse, air traffic controller recovery, HIMS victims, HIMS reform, aviation medical certification, HIMS nightmare, HIMS costs, HIMS extortion, pilot DUI, Karlene Petitt, Monica Richardson, Paul Valone, HIMS Nightmare, aviation safety whistleblower, HIMS AME, Special Issuance, pilot rights
