@@ -48,10 +48,12 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
 ### Information & Critical Analysis Sites
 - **[faahimsprogram.com](https://faahimsprogram.com)** - HIMS program information and requirements
 - **[aeromedicalcompass.org](https://aeromedicalcompass.org)** - Aviation medical certification resources
-- **[himsnightmare.com](https://himsnightmare.com)** - Critical perspectives and documented HIMS issues
+- **[himsnightmare.com](https://himsnightmare.com)** - Critical perspectives and documented HIMS issues by Paul Valone
+
+### Podcasts & Audio Resources
+- **[Paul Valone - The HIMS Nightmare](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Critical analysis of HIMS program
 
 ### YouTube Advocacy Channels
-- **[The Pilots Pandemic (Paul Vallone)](https://www.youtube.com/@pilotspandemic)** - Pilot rights, industry accountability, career protection
 - **[Redacted (Clayton Morris)](https://www.youtube.com/@RedactedNews)** - Investigative journalism with aviation safety segments
 - **Karlene Petitt interviews** - Aviation safety whistleblower content
 
@@ -75,11 +77,7 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
    https://www.youtube.com/watch?v=mDQx75Z7510
    - Aviation industry insider perspectives
 
-5. **The Pilots Pandemic Channel (Paul Vallone)**
-   https://www.youtube.com/@pilotspandemic
-   - Ongoing pilot advocacy and industry accountability
-
-**Search YouTube for:** "FAA HIMS extortion", "Pilots Pandemic FAA", "Karlene Petitt whistleblower", "HIMS reform"
+**Search YouTube for:** "FAA HIMS extortion", "Karlene Petitt whistleblower", "HIMS reform"
 
 ---
 
@@ -112,10 +110,8 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
 - Pilots for HIMS Reform (organization)
 - Karlene Petitt, PhD (Aviation Safety)
 
-### YouTube Channels:
-- The Pilots Pandemic
-- Redacted
-- Search "Karlene Petitt aviation"
+### Podcasts:
+- The HIMS Nightmare - Paul Valone
 
 ---
 
@@ -130,7 +126,7 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
 
 ## 🔑 SEO Keywords
 
-`FAA HIMS program` • `HIMS AME` • `Special Issuance` • `Pilot substance abuse` • `Air traffic controller HIMS` • `Aviation mental health` • `FAA medical certification` • `HIMS victims` • `HIMS reform` • `HIMS extortion` • `Pilot DUI` • `Aviation safety whistleblower` • `Karlene Petitt` • `Pilots for HIMS Reform` • `Paul Vallone` • `Pilots Pandemic` • `Monica Richardson` • `HIMS nightmare` • `Pilot rights`
+`FAA HIMS program` • `HIMS AME` • `Special Issuance` • `Pilot substance abuse` • `Air traffic controller HIMS` • `Aviation mental health` • `FAA medical certification` • `HIMS victims` • `HIMS reform` • `HIMS extortion` • `Pilot DUI` • `Aviation safety whistleblower` • `Karlene Petitt` • `Pilots for HIMS Reform` • `Paul Valone` • `HIMS Nightmare` • `Monica Richardson` • `Pilot rights`
 
 ---
 
