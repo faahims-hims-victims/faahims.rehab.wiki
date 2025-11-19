@@ -49,7 +49,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - Insurance claim disputes
 - Challenging inappropriate requirements
 - **Any indication you're being set up**
-- **Contact from friends/family by company**
+- **Company (or affiliates) contacting your friends/family/et al. feigning "concern," or intelligence gathering**
 
 **When you might not need attorney (rare):**
 - Very simple, straightforward cases
