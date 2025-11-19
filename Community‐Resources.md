@@ -6,7 +6,7 @@
 **[Visit the HIMS Victims Forum](https://hims-victims.freeforums.net)**
 
 The largest and most active HIMS support community with:
-- **Thousands of real pilot and ATC experiences**
+- **Dozens of real pilot and ATC experiences**
 - Active discussions on all HIMS topics
 - **HIMS AME reviews and recommendations** from actual pilots
 - **Cost discussions and financial strategies** openly shared
@@ -121,42 +121,6 @@ The largest and most active HIMS support community with:
 
 ---
 
-#### 5. **The Pilots Pandemic - Paul Vallone** ⭐
-**Channel:** https://www.youtube.com/@pilotspandemic
-
-**About:**
-- Ongoing pilot rights advocacy
-- Aviation industry accountability
-- Career protection strategies
-- Pandemic-era aviation challenges
-- Industry corruption and pilot issues
-- Legal rights education for pilots
-
-**Key Content:**
-- Investigative reports on aviation industry
-- Pilot rights education videos
-- Career protection strategies
-- Industry accountability discussions
-- Interviews with aviation professionals
-- Analysis of FAA policies and procedures
-
-**Topics covered:**
-- Pilot advocacy and rights
-- Aviation industry transparency
-- Career protection during challenges
-- Legal rights for pilots
-- Industry reform efforts
-- Challenging unjust policies
-- Employment protection
-
-**How to use channel:**
-- Subscribe for ongoing content
-- Search channel for "HIMS", "FAA", "pilot rights"
-- Check video descriptions for resources
-- Share videos to raise awareness
-
----
-
 ### **YouTube Search Terms for More Content:**
 
 **Primary searches:**
@@ -167,10 +131,6 @@ The largest and most active HIMS support community with:
 - "FAA medical corruption"
 
 **Advocates & Channels:**
-- "Pilots Pandemic FAA"
-- "Pilots Pandemic HIMS"
-- "Paul Vallone aviation"
-- "Paul Vallone pilot rights"
 - "Karlene Petitt whistleblower"
 - "Karlene Petitt Delta"
 - "Karlene Petitt aviation safety"
@@ -189,6 +149,45 @@ The largest and most active HIMS support community with:
 - "HIMS financial burden"
 
 **After watching videos:** Discuss on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)
+
+---
+
+## 🎙️ Podcast Resources - Critical Analysis
+
+### **Paul Valone - The HIMS Nightmare** ⭐
+
+**Listen:** [The HIMS Nightmare Podcast Episode](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
+
+**About Paul Valone:**
+- Author of comprehensive HIMS program analysis
+- Documented pilot experiences and outcomes
+- Critical examination of program structure
+- Reform advocate
+
+**Topics covered in podcast:**
+- Detailed analysis of HIMS program issues
+- Financial burden documentation
+- Pilot experiences and outcomes
+- Program structure problems
+- Testing requirements and costs
+- Treatment facility issues
+- AME relationships and conflicts of interest
+- Reform advocacy and needed changes
+
+**Written resources:**
+- **Website:** [himsnightmare.com](https://himsnightmare.com)
+- Comprehensive documentation of HIMS issues
+- Real pilot testimonies
+- Cost analysis
+- Program critiques
+
+**Why this podcast is essential:**
+- Deep dive into HIMS problems
+- Well-researched and documented
+- Pilot-focused perspective
+- Advocates for real change
+
+**After listening:** Discuss on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)
 
 ---
 
@@ -363,43 +362,43 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 
 ---
 
-### **Paul Vallone - The Pilots Pandemic** ⭐
-**YouTube Channel:** https://www.youtube.com/@pilotspandemic
+### **Paul Valone - The HIMS Nightmare** ⭐
+**Website:** https://himsnightmare.com
+**Podcast:** [The HIMS Nightmare Episode](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
 
 **About Paul:**
+- Author of comprehensive HIMS analysis
+- Documented HIMS program issues
+- Critical examination of costs and structure
 - Pilot rights advocate
-- Aviation industry accountability investigator
-- Career protection educator
-- Industry watchdog
 
-**Channel focus:**
-- Pilot rights and protections
-- Aviation industry transparency
-- Career protection during challenges
-- FAA policy analysis
-- Industry reform advocacy
-- Employment protection strategies
-- Legal rights education
+**His work:**
+- **Website documentation** at himsnightmare.com
+- Detailed cost analysis
+- Program structure critique
+- Pilot testimonies compilation
+- Reform advocacy
+- AME conflicts of interest exposure
 
-**Why subscribe:**
-- Ongoing advocacy content
-- Timely industry analysis
-- Practical career advice
-- Alternative viewpoints
+**Resources:**
+- **Podcast interview** - Deep dive into HIMS problems
+- **Website articles** - Written documentation
+- **Pilot stories** - Real experiences
+- **Cost breakdowns** - Financial burden evidence
+
+**Why his work matters:**
+- Well-researched documentation
+- Comprehensive analysis
 - Pilot-focused perspective
-- Real issues affecting pilots
+- Advocates for systemic change
+- Exposes financial conflicts
 
-**How to use:**
-- **Subscribe** to YouTube channel
-- **Search** channel for specific topics (HIMS, FAA, rights)
-- **Check** video descriptions for resources
-- **Share** videos to raise awareness
-- **Comment** and engage with content
-- **Search:** "Pilots Pandemic FAA", "Pilots Pandemic HIMS"
-
-**Connect:**
-- YouTube channel: The Pilots Pandemic
-- Check video descriptions for additional contact info
+**How to support:**
+- **Visit:** himsnightmare.com
+- **Listen:** The HIMS Nightmare podcast
+- **Share:** His documentation and analysis
+- **Reference:** His research in discussions
+- **Support:** Reform efforts based on his findings
 
 ---
 
@@ -439,33 +438,6 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 
 ---
 
-### **HIMS Nightmare** ⭐
-**Website:** https://himsnightmare.com
-
-**Content:**
-- **Critical analysis of HIMS program**
-- Documented pilot experiences
-- Program cost analysis
-- Reform advocacy
-- Real issues exposed
-- Warning signs
-- Problem documentation
-
-**Why important:**
-- Unfiltered perspective on HIMS
-- Documents actual problems
-- Warns pilots of issues
-- Advocates for change
-- No sugar-coating
-
-**Use for:**
-- Understanding program problems
-- Real cost analysis
-- Warning signs
-- Reform arguments
-
----
-
 ## 📱 Social Media & Online Presence
 
 ### **Hashtags to Follow:**
@@ -478,12 +450,11 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 - **#AviationMentalHealth**
 - **#PilotsForHIMSReform**
 - **#KarlenePetitt**
-- **#PilotsPandemic**
+- **#HIMSNightmare**
 
 ### **Twitter/X Accounts to Follow:**
 - **@KarlenePetitt** ⭐ - Aviation safety advocate (highly active, must-follow)
 - Search **@HIMSReform** - Pilots for HIMS Reform official
-- Search **@PaulVallone** or **@PilotsPandemic**
 - Aviation attorney accounts - search "aviation attorney"
 - Pilot advocacy organizations
 
@@ -536,7 +507,6 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 ### **Instagram:**
 - Search **"pilotsforhimsreform"**
 - Search **"karlenepetitt"**
-- Search **"pilotspandemic"**
 - Follow aviation advocacy accounts
 - Share infographics and resources
 
@@ -578,21 +548,23 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 
 **Step 1:** Read and understand
 1. **Join [hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ - Read experiences for weeks
-2. **Watch critical YouTube videos** (all 5 above) - Understand the issues
-3. **Read this entire wiki** - Learn the process
-4. **Search Reddit and Pilots of America** - Recent discussions
+2. **Watch critical YouTube videos** (all above) - Understand the issues
+3. **Listen to [The HIMS Nightmare podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Paul Valone's analysis
+4. **Read [himsnightmare.com](https://himsnightmare.com)** - Comprehensive documentation
+5. **Read this entire wiki** - Learn the process
+6. **Search Reddit and Pilots of America** - Recent discussions
 
 **Step 2:** Get informed
-5. **Research HIMS AMEs** on [hims-victims forum](https://hims-victims.freeforums.net)
-6. **Understand costs** - Read real pilot expenses
-7. **Learn your rights** - See [Legal Rights](Legal-Rights) page
-8. **Know the timeline** - See [HIMS Timeline](HIMS-Timeline) page
+7. **Research HIMS AMEs** on [hims-victims forum](https://hims-victims.freeforums.net)
+8. **Understand costs** - Read real pilot expenses
+9. **Learn your rights** - See [Legal Rights](Legal-Rights) page
+10. **Know the timeline** - See [HIMS Timeline](HIMS-Timeline) page
 
 **Step 3:** Connect and prepare
-9. **Consider advocacy** - [pilotsforhimsreform.org](https://pilotsforhimsreform.org)
-10. **Document everything** - Start now
-11. **Find support** - Multiple communities above
-12. **Make informed decisions** - Don't rush
+11. **Consider advocacy** - [pilotsforhimsreform.org](https://pilotsforhimsreform.org)
+12. **Document everything** - Start now
+13. **Find support** - Multiple communities above
+14. **Make informed decisions** - Don't rush
 
 ---
 
@@ -611,7 +583,7 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 
 **Consider:**
 8. **Support reform** - Share your story with [Pilots for HIMS Reform](https://pilotsforhimsreform.org)
-9. **Advocacy** - Follow Karlene Petitt, Paul Vallone
+9. **Advocacy** - Follow Karlene Petitt, read Paul Valone's work
 10. **Help others** - Post updates on your journey
 
 ---
@@ -636,15 +608,15 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 
 ### **Essential (Use These First):**
 1. **[hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ #1 - Real experiences, HIMS AME reviews, costs
-2. **Critical YouTube videos** (5 videos above) - Understanding the issues
-3. **[pilotsforhimsreform.org](https://pilotsforhimsreform.org)** - Reform advocacy
-4. **[Pilots of America](https://www.pilotsofamerica.com)** - Community discussions
+2. **Critical YouTube videos** (all above) - Understanding the issues
+3. **[The HIMS Nightmare podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Paul Valone's comprehensive analysis
+4. **[himsnightmare.com](https://himsnightmare.com)** - Written documentation
+5. **[pilotsforhimsreform.org](https://pilotsforhimsreform.org)** - Reform advocacy
+6. **[Pilots of America](https://www.pilotsofamerica.com)** - Community discussions
 
 ### **Very Important:**
-5. **[Reddit r/flying](https://www.reddit.com/r/flying)** - Anonymous discussions, recent experiences
-6. **[The Pilots Pandemic](https://www.youtube.com/@pilotspandemic)** - Ongoing advocacy
-7. **[Karlene Petitt](https://karlenepetitt.com)** - Whistleblower advocacy
-8. **[HIMS Nightmare](https://himsnightmare.com)** - Critical analysis
+7. **[Reddit r/flying](https://www.reddit.com/r/flying)** - Anonymous discussions, recent experiences
+8. **[Karlene Petitt](https://karlenepetitt.com)** - Whistleblower advocacy
 
 ### **Additional Resources:**
 9. [faahimsprogram.com](https://faahimsprogram.com) - Program information
@@ -654,30 +626,10 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 
 ---
 
-## 🎬 YouTube Channels Summary
-
-**Subscribe to these channels:**
-
-1. **The Pilots Pandemic** - https://www.youtube.com/@pilotspandemic
-   - Pilot rights advocacy
-   - Ongoing content
-   
-2. **Redacted** - https://www.youtube.com/@RedactedNews
-   - Investigative journalism
-   - Aviation safety segments
-   
-3. **Search for:**
-   - Karlene Petitt interviews
-   - Monica Richardson content
-   - Aviation attorney channels
-   - Pilot advocacy content
-
----
-
 ## Related Wiki Pages
 
 - [What is HIMS?](What-is-HIMS)
-- [Finding a HIMS AME](Finding-HIMS-AME)
+- [Finding HIMS AME](Finding-HIMS-AME)
 - [HIMS Timeline](HIMS-Timeline)
 - [HIMS Costs](HIMS-Costs)
 - [Legal Rights](Legal-Rights)
@@ -695,10 +647,15 @@ Advocating for fair, transparent, and cost-effective HIMS program reforms
 - Warnings about problems
 - Peer support
 
-**Everything else supplements this primary resource.**
+**Critical analysis resources:**
+- **[The HIMS Nightmare](https://himsnightmare.com)** - Paul Valone's comprehensive documentation
+- **[HIMS Nightmare Podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Audio deep dive
+- **YouTube exposés** - Visual documentation
+
+**Everything else supplements these primary resources.**
 
 **You are not alone. Thousands of pilots have gone through this. The community is here to support you.**
 
 ---
 
-**Keywords:** HIMS community, HIMS support, pilot support forum, HIMS victims, aviation medical support, pilot recovery, HIMS reform, Pilots of America, Reddit flying, HIMS resources, Karlene Petitt, Pilots for HIMS Reform, Paul Vallone, Pilots Pandemic, HIMS extortion, Monica Richardson, Mike Danford, Doug Greene, Redacted, Clayton Morris, aviation safety whistleblower, pilot rights, HIMS advocacy, HIMS AME reviews
+**Keywords:** HIMS community, HIMS support, pilot support forum, HIMS victims, aviation medical support, pilot recovery, HIMS reform, Pilots of America, Reddit flying, HIMS resources, Karlene Petitt, Pilots for HIMS Reform, Paul Valone, HIMS Nightmare, HIMS extortion, Monica Richardson, Mike Danford, Doug Greene, Redacted, Clayton Morris, aviation safety whistleblower, pilot rights, HIMS advocacy, HIMS AME reviews, HIMS podcast
