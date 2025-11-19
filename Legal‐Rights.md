@@ -148,14 +148,14 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - **Documentation building** - Every minor issue documented, normal behavior characterized as "concerning"
 - **Peer reports** - Other pilots "encouraged" or pressured to report concerns
 - **Union involvement** - Union rep suggests "getting help," pushing you toward HIMS
-- **Setup situations** - Putting you in positions to fail or slip up
+- **Set up situations** - Putting you in positions to fail or slip up
 - **Isolation** - Removing from good schedules, popular routes, preferred aircraft, supportive crew
 
 ---
 
 ### **Advanced Targeting Tactics - Surveillance and Manipulation:**
 
-**The surveillance and setup reality (documented on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)):**
+**The surveillance and set up reality (documented on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)):**
 
 **Layover surveillance:**
 - ⚠️ **Company monitors your hotel behavior** - What you order, where you go, who you're with
@@ -173,7 +173,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - ⚠️ **Crew member "concerns" manufactured** - Other pilots pressured to report you, even without basis
 - ⚠️ **Bar/restaurant incidents invented** - "Staff said you were drinking" (you weren't there or weren't drinking)
 - ⚠️ **Room service "evidence" misrepresented** - Normal orders portrayed as suspicious or alcohol-related
-- ⚠️ **Setup situations created** - Intentionally put in stressful scenarios to provoke reactions
+- ⚠️ **Set up situations created** - Intentionally put in stressful scenarios to provoke reactions
 - ⚠️ **Behavior mischaracterized** - Normal, appropriate actions described as "erratic," "concerning," "unstable"
 - ⚠️ **Timing manipulated** - Incidents dated or timed to create patterns that don't exist
 - ⚠️ **Context removed** - Behavior taken out of context to appear problematic
@@ -242,7 +242,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 
 "Crew members were being asked to report 'concerns' about me. Most refused but a few cooperated. Suddenly I had 'multiple reports' - all manufactured."
 
-"My own union rep was part of the setup. He was feeding information to company while pretending to help me."
+"My own union rep was part of the set up. He was feeding information to company while pretending to help me."
 
 "They invented a hotel incident that never happened. Said I was 'belligerent' with staff. I was never even at that hotel that night - I have receipts proving I was elsewhere."
 
@@ -254,7 +254,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 
 "Another HIMS pilot told me he was threatened: 'Help us document concerns about Pilot X or your renewal might have issues.' He refused and they made his life hell."
 
-"They created a narrative that I was 'deteriorating.' Nothing changed in my behavior - they just started characterizing normal things as 'concerning.' Classic setup."
+"They created a narrative that I was 'deteriorating.' Nothing changed in my behavior - they just started characterizing normal things as 'concerning.' Classic set up."
 
 "Found out later the 'anonymous reports' were all from the same source - a chief pilot who wanted me gone. But they made it sound like multiple people."
 
@@ -284,7 +284,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 **What they're trying to do:**
 1. Document "concerns" about your behavior (real or fabricated)
 2. Create paper trail of "erratic" conduct through surveillance and mischaracterization
-3. Push you into making mistake through fatigue, stress, setup situations
+3. Push you into making mistake through fatigue, stress, set up situations
 4. Get you to "voluntarily" self-disclose through pressure and intimidation
 5. Have enough documentation (real or manufactured) to force HIMS entry
 6. Make your life miserable until you comply or quit
@@ -390,7 +390,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - Protects documentation under attorney-client privilege
 - Creates evidence for later legal action
 - Shows pattern of targeting, harassment, fabrication
-- May prevent HIMS entry by exposing the setup
+- May prevent HIMS entry by exposing the set up
 - Useful for grievance, lawsuit, EEOC complaint
 - **Can prove fabrications and destroy their case**
 - **May expose illegal surveillance or privacy violations**
@@ -464,7 +464,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - **"Your reputation is suffering, HIMS could help"**
 
 **Translation:**
-- Union is part of the setup
+- Union is part of the set up
 - They want you in HIMS or gone
 - They won't fight for you
 - They're working with company
@@ -1004,7 +1004,7 @@ Many pilots don't realize they have legal rights throughout the HIMS process. Un
 - Advocating for your rights against FAA
 - **Addressing harassment or targeting concerns**
 - **Challenging surveillance or fabrications**
-- **Fighting the pre-HIMS setup**
+- **Fighting the pre-HIMS set up**
 
 **CRITICAL ADVICE - Consult Attorney BEFORE engaging union:**
 
@@ -2314,7 +2314,7 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 18. **If being targeted, GET ATTORNEY IMMEDIATELY** - You're predestined for HIMS unless you fight
 19. **Targeting involves surveillance, fabrications, manipulation** - Layover surveillance, room service bills pulled, hotel staff questioned, crew members enlisted to watch you, bar/restaurant staff contacted, social media monitored, friends and family contacted by company, other HIMS pilots threatened to report on you, rumors deliberately spread, all manner of manipulation tactics documented and verified
 20. **Attorneys can be compromised** - Choose very carefully, get recommendations from pilots who WON, not from union or company
-21. **Never self-disclose when being targeted** - That's exactly what they want, attorney can expose the setup instead
+21. **Never self-disclose when being targeted** - That's exactly what they want, attorney can expose the set up instead
 22. **Some pilots avoid HIMS entirely by fighting early** - Prevention through legal action is possible
 23. **Fabricated evidence can be destroyed** - Attorney can subpoena hotel records, security footage, depose witnesses under oath, expose the conspiracy
 24. **The system is broken but you can survive it** - With proper legal representation, documentation, and strategic approach
