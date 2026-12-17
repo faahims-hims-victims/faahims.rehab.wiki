@@ -5,27 +5,20 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
 ## 🎯 Quick Navigation
 
 ### Getting Started
-- [What is the HIMS Program?](What-is-HIMS)
-- [HIMS Program Requirements](HIMS-Requirements)
-- [Finding a HIMS AME](Finding-HIMS-AME)
-- [Special Issuance Medical Certificate](Special-Issuance)
+- [What is the HIMS Program?](What‐is‐HIMS)
+- [HIMS Program Requirements](https://faahims.rehab/hims-requirements.html)
+- [Finding a HIMS AME](Finding‐HIMS‐AME)
+- [Special Issuance Medical Certificate](https://faahims.rehab/pilot-medical-certification.html)
 
 ### Program Process
-- [Complete HIMS Timeline](HIMS-Timeline)
-- [Neuropsychological Testing](Neuropsych-Testing)
-- [Drug & Alcohol Testing](Testing-Protocols)
-- [Recovery Programs & Support](Recovery-Programs)
-
-### By Issue Type
-- [Substance Abuse & DUI Cases](Substance-Abuse-DUI)
-- [Mental Health & Medications](Mental-Health)
-- [Self-Disclosure Strategies](Self-Disclosure)
+- [Complete HIMS Timeline](HIMS‐Timeline)
+- [Recovery Programs & Support](https://faahims.rehab/aviation-medical-recovery.html)
 
 ### Resources & Support
-- [Community Resources & Contacts](Community-Resources)
-- [Legal Rights & Options](Legal-Rights)
-- [Cost Breakdown](HIMS-Costs)
-- [Frequently Asked Questions](FAQ)
+- [Community Resources & Contacts](Community‐Resources)
+- [Legal Rights & Options](Legal‐Rights)
+- [Cost Breakdown](HIMS‐Costs)
+- [Frequently Asked Questions](https://faahims.rehab/faq.html)
 
 ---
 
@@ -33,7 +26,7 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
 
 ### Primary Community Forum
 - **[hims-victims.freeforums.net](https://hims-victims.freeforums.net)** ⭐ PRIMARY RESOURCE - Thousands of real pilot experiences, HIMS AME reviews, anonymous support, cost discussions
-- **[faahims.rehab](https://faahims.rehab)** - Searchable mirror of forum content
+- **[faahims.rehab](https://faahims.rehab)** - The HIMS program's success claims in its own words, beside the record
 
 ### Aviation Discussion Forums
 - **[Pilots of America HIMS Forum](https://www.pilotsofamerica.com/community/forums/medical-topics.16/)** - Active medical certification discussions
@@ -51,7 +44,7 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
 - **[himsnightmare.com](https://himsnightmare.com)** - Critical perspectives and documented HIMS issues by Paul Valone
 
 ### Podcasts & Audio Resources
-- **[Paul Valone - The HIMS Nightmare](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Critical analysis of HIMS program
+- **[Paul Valone - The HIMS Nightmare](https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)** - Critical analysis of HIMS program
 
 ### YouTube Advocacy Channels
 - **[Redacted (Clayton Morris)](https://www.youtube.com/@RedactedNews)** - Investigative journalism with aviation safety segments
@@ -64,18 +57,18 @@ Welcome to the comprehensive **FAA HIMS (Human Intervention Motivation Study) pr
    https://www.youtube.com/watch?v=utKRZv8PTfc
    - Critical analysis of HIMS program problems
 
-2. **FAA HIMS Extortion Series** (3 videos documenting financial issues)
-   - https://www.youtube.com/watch?v=3IQN6Glm1F0
-   - https://www.youtube.com/watch?v=rZUBmsOUoRA
-   - https://www.youtube.com/watch?v=Vu6YseT1p5w
+2. **Three more videos on HIMS, from three channels**
+   - "HIMS Program for pilots and professionals forced to AA meetings & 12 step rehabs" (Monica Richardson): https://www.youtube.com/watch?v=3IQN6Glm1F0
+   - "FAA HIMS Psychiatrist Extorts Me And Takes Full Advantage Of My Situation" (Brian Your Flying Mentor): https://www.youtube.com/watch?v=rZUBmsOUoRA
+   - "Pilots speak out on mental health policies provided by FAA" (CBS Colorado): https://www.youtube.com/watch?v=Vu6YseT1p5w
 
 3. **Karlene Petitt - Delta Whistleblower on Redacted**
    https://www.youtube.com/watch?v=QUrKlToVzls
    - With Clayton Morris - Aviation safety whistleblower testimony
 
-4. **Doug Greene - Redacted Interview**
+4. **Airline pilot whistleblower on Redacted** (July 2025)
    https://www.youtube.com/watch?v=mDQx75Z7510
-   - Aviation industry insider perspectives
+   - "You're Not Safe at 30,000 Feet: Airline pilot whistleblower FIRED for speaking out"
 
 **Search YouTube for:** "FAA HIMS extortion", "Karlene Petitt whistleblower", "HIMS reform"
 
