@@ -2152,7 +2152,7 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 
 ### **Paul Valone - The HIMS Nightmare**
 **Website:** [himsnightmare.com](https://himsnightmare.com)
-**Podcast:** [The HIMS Nightmare Episode](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
+**Podcast:** [The HIMS Nightmare Episode](https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
 
 **About:**
 - Comprehensive HIMS program analysis and documentation
@@ -2200,7 +2200,7 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 
 **4. Raise public awareness:**
 - Share critical YouTube videos
-- Share [The HIMS Nightmare podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
+- Share [The HIMS Nightmare podcast](https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
 - Social media advocacy (use hashtags #HIMSReform #PilotRights)
 - Professional pilot organizations
 - Union involvement and support
@@ -2246,7 +2246,7 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 
 **Critical analysis and documentation:**
 - [himsnightmare.com](https://himsnightmare.com) - Paul Valone's comprehensive analysis
-- [The HIMS Nightmare Podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550) - Audio deep dive
+- [The HIMS Nightmare Podcast](https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550) - Audio deep dive
 
 **Legal and regulatory references:**
 - **14 CFR Part 67** - Medical standards with "shall issue" requirement
@@ -2261,12 +2261,12 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 
 ## Related Wiki Pages
 
-- [What is HIMS?](What-is-HIMS)
-- [Finding HIMS AME](Finding-HIMS-AME)
-- [HIMS Timeline](HIMS-Timeline)
-- [HIMS Costs](HIMS-Costs)
-- [Community Resources](Community-Resources)
-- [FAQ](FAQ)
+- [What is HIMS?](What‐is‐HIMS)
+- [Finding HIMS AME](Finding‐HIMS‐AME)
+- [HIMS Timeline](HIMS‐Timeline)
+- [HIMS Costs](HIMS‐Costs)
+- [Community Resources](Community‐Resources)
+- [FAQ](https://faahims.rehab/faq.html)
 
 ---
 
@@ -2282,7 +2282,7 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 
 **Critical analysis:**
 - [HIMS Nightmare website](https://himsnightmare.com)
-- [HIMS Nightmare podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
+- [HIMS Nightmare podcast](https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
 
 **Legal help:**
 - AOPA Legal Services - Attorney referrals
@@ -2307,7 +2307,7 @@ The HIMS system is broken. Retaliation shouldn't happen. Unconstitutional requir
 11. **Privacy is a WEAPON in HIMS - understand and use it strategically** - Most HIMS programs have NO code of ethics, NO confidentiality requirements, NO HIPAA protections. They will freely share your most intimate medical details, confessions, diagnoses, treatment information with everyone at your airline under guise of "keeping you accountable." Many HIMS monitors are other pilots, management, or volunteers with ZERO ethical obligations. They will happily disseminate your clinical information throughout your workplace claiming it's "for your recovery." **CRITICAL:** Knowing this lack of confidentiality can be used to YOUR strategic advantage - control what you share, when, and with whom. Never assume anything is confidential. Everything you say can and will be shared. Use this knowledge strategically. **With attorney counsel, the gossip network can be used in all sorts of creative ways** - not just positive PR can be spread, but strategic information management, counter-narratives, reputation rehabilitation, and all manner of legal tactical applications. Attorney can advise on strategic disclosure vs. strategic silence.
 12. **Support reform efforts** - Help change the system
 13. **Community is here** - [hims-victims.freeforums.net](https://hims-victims.freeforums.net)
-14. **Critical documentation exists** - Read [himsnightmare.com](https://himsnightmare.com), listen to [The HIMS Nightmare podcast](https://podcasts.apple.com/nz/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
+14. **Critical documentation exists** - Read [himsnightmare.com](https://himsnightmare.com), listen to [The HIMS Nightmare podcast](https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550)
 15. **You're not powerless** - But you need proper legal representation
 16. **Part 67 is the standard** - Not FAA discretion or whim
 17. **Retaliation is real** - Choose your battles strategically
