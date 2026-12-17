@@ -10,7 +10,7 @@ The FAA and HIMS AMEs often underestimate the true cost of the HIMS program. Thi
 - **Complex cases:** $50,000-100,000+ (multiple issues, 5+ years)
 - **Plus lost income:** Varies significantly, often $20,000-100,000+
 
-**Watch:** [FAA HIMS Extortion Series](https://www.youtube.com/watch?v=3IQN6Glm1F0) for documented costs
+**Watch:** ["FAA HIMS Psychiatrist Extorts Me And Takes Full Advantage Of My Situation"](https://www.youtube.com/watch?v=rZUBmsOUoRA) (Brian Your Flying Mentor, 2024), one pilot's account of his HIMS psychiatrist
 
 **Discuss real costs on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)**
 
@@ -70,7 +70,6 @@ The FAA and HIMS AMEs often underestimate the true cost of the HIMS program. Thi
 - **Testing:** Cognitive, memory, executive function
 - **Report:** Comprehensive written report
 - **Required for:** Many cases, especially with any cognitive concerns
-- **See:** [Neuropsych Testing](Neuropsych-Testing) for details
 
 **Total evaluations:** $4,500-10,500
 
@@ -144,8 +143,6 @@ The FAA and HIMS AMEs often underestimate the true cost of the HIMS program. Thi
 - **Year 5+:** $800-1,500/year (8-12 tests)
 
 **5-year testing total:** $8,000-14,000
-
-**Watch:** [HIMS Extortion videos](https://www.youtube.com/watch?v=3IQN6Glm1F0) on testing costs
 
 ---
 
@@ -632,11 +629,11 @@ Add to above totals:
 
 ## Related Pages
 
-- [HIMS Timeline](HIMS-Timeline)
-- [Finding HIMS AME](Finding-HIMS-AME)
-- [What is HIMS?](What-is-HIMS)
-- [Community Resources](Community-Resources)
-- [Legal Rights](Legal-Rights)
+- [HIMS Timeline](HIMS‐Timeline)
+- [Finding HIMS AME](Finding‐HIMS‐AME)
+- [What is HIMS?](What‐is‐HIMS)
+- [Community Resources](Community‐Resources)
+- [Legal Rights](Legal‐Rights)
 
 ---
 
@@ -646,13 +643,13 @@ Add to above totals:
 **Get real cost data from actual pilots**
 
 **Watch:**
-- [FAA HIMS Extortion Part 1](https://www.youtube.com/watch?v=3IQN6Glm1F0)
-- [FAA HIMS Extortion Part 2](https://www.youtube.com/watch?v=rZUBmsOUoRA)
-- [FAA HIMS Extortion Part 3](https://www.youtube.com/watch?v=Vu6YseT1p5w)
+- ["HIMS Program for pilots and professionals forced to AA meetings & 12 step rehabs"](https://www.youtube.com/watch?v=3IQN6Glm1F0) (Monica Richardson)
+- ["FAA HIMS Psychiatrist Extorts Me And Takes Full Advantage Of My Situation"](https://www.youtube.com/watch?v=rZUBmsOUoRA) (Brian Your Flying Mentor)
+- ["Pilots speak out on mental health policies provided by FAA"](https://www.youtube.com/watch?v=Vu6YseT1p5w) (CBS Colorado)
 
 **Advocacy:**
 - [Pilots for HIMS Reform](https://pilotsforhimsreform.org)
-- [The Pilots Pandemic](https://www.youtube.com/@pilotspandemic)
+- [The Pilots Pandemic](https://podcasts.apple.com/us/podcast/the-pilots-pandemic/id1552155873) - Podcast on pilot mental health
 
 ---
 
