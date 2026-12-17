@@ -34,7 +34,7 @@ The HIMS program timeline varies significantly based on your specific situation,
 3. **Join [hims-victims.freeforums.net](https://hims-victims.freeforums.net)** - Get immediate advice
 4. **Don't talk to FAA yet** - Get advice first
 5. **Contact aviation attorney** (highly recommended)
-6. **Start researching HIMS AMEs** - See [Finding HIMS AME](Finding-HIMS-AME)
+6. **Start researching HIMS AMEs** - See [Finding HIMS AME](Finding‐HIMS‐AME)
 
 **Timeline:** Day 0-30
 **Status:** Grounded, gathering information
@@ -52,7 +52,7 @@ The HIMS program timeline varies significantly based on your specific situation,
 4. **Make decision** - Week 6-8
 5. **Schedule initial appointment** - Often 2-6 weeks wait
 
-**See [Finding HIMS AME](Finding-HIMS-AME) for detailed guidance**
+**See [Finding HIMS AME](Finding‐HIMS‐AME) for detailed guidance**
 
 ### **Initial HIMS AME Evaluation (Week 8-12):**
 
@@ -105,7 +105,6 @@ Depending on your case, you'll need:
 - **Cost:** $2,000-4,000
 - **Timeline:** 2-6 weeks wait for appointment
 - **Results:** 2-4 weeks for written report
-- **See:** [Neuropsych Testing](Neuropsych-Testing) page
 
 **Total evaluation costs:** $4,000-10,000+
 **Total evaluation time:** 2-4 months
@@ -382,7 +381,7 @@ Depending on your case, you'll need:
 - Schedule conflicts (treatment delays)
 
 **How to minimize delays:**
-- Choose responsive HIMS AME (see [Finding HIMS AME](Finding-HIMS-AME))
+- Choose responsive HIMS AME (see [Finding HIMS AME](Finding‐HIMS‐AME))
 - Submit everything complete and accurate
 - Follow all requirements exactly
 - Maintain perfect testing record
@@ -456,7 +455,7 @@ Depending on your case, you'll need:
 | 48-60 | Reduced monitoring | $5,000-10,000 | Flying, monitored |
 | 60+ | Long-term maintenance | $3,000-8,000/yr | Flying, some monitoring |
 
-**These are estimates. Reality varies widely. See [HIMS Costs](HIMS-Costs) for detailed breakdown.**
+**These are estimates. Reality varies widely. See [HIMS Costs](HIMS‐Costs) for detailed breakdown.**
 
 ---
 
@@ -481,7 +480,7 @@ Depending on your case, you'll need:
 - May lose job during process
 - Need financial cushion
 
-**See [HIMS Costs](HIMS-Costs) for detailed financial planning**
+**See [HIMS Costs](HIMS‐Costs) for detailed financial planning**
 
 ---
 
@@ -586,12 +585,10 @@ Depending on your case, you'll need:
 
 ## Related Pages
 
-- [What is HIMS?](What-is-HIMS)
-- [Finding HIMS AME](Finding-HIMS-AME)
-- [HIMS Costs](HIMS-Costs)
-- [Neuropsych Testing](Neuropsych-Testing)
-- [Testing Protocols](Testing-Protocols)
-- [Community Resources](Community-Resources)
+- [What is HIMS?](What‐is‐HIMS)
+- [Finding HIMS AME](Finding‐HIMS‐AME)
+- [HIMS Costs](HIMS‐Costs)
+- [Community Resources](Community‐Resources)
 
 ---
 
@@ -606,7 +603,7 @@ Depending on your case, you'll need:
 
 **Advocacy:**
 - [Pilots for HIMS Reform](https://pilotsforhimsreform.org) - Fighting for change
-- [The Pilots Pandemic](https://www.youtube.com/@pilotspandemic) - Pilot rights
+- [The Pilots Pandemic](https://podcasts.apple.com/us/podcast/the-pilots-pandemic/id1552155873) - Podcast on pilot mental health
 
 ---
 
