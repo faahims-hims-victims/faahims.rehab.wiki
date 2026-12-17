@@ -681,19 +681,18 @@ Read warning stories on:
 
 Watch these to understand what you're dealing with:
 
-**1. FAA HIMS Extortion Series** - Financial realities:
-   - Part 1: https://www.youtube.com/watch?v=3IQN6Glm1F0
-   - Part 2: https://www.youtube.com/watch?v=rZUBmsOUoRA
-   - Part 3: https://www.youtube.com/watch?v=Vu6YseT1p5w
-   - **Learn:** True costs, what to watch for, financial pressures
+**1. Three videos from three channels** - Pilots' own accounts and a news report:
+   - "HIMS Program for pilots and professionals forced to AA meetings & 12 step rehabs" (Monica Richardson, 2021): https://www.youtube.com/watch?v=3IQN6Glm1F0
+   - "FAA HIMS Psychiatrist Extorts Me And Takes Full Advantage Of My Situation" (Brian Your Flying Mentor, 2024): https://www.youtube.com/watch?v=rZUBmsOUoRA
+   - "Pilots speak out on mental health policies provided by FAA" (CBS Colorado): https://www.youtube.com/watch?v=Vu6YseT1p5w
 
 **2. Monica Richardson & Mike Danford** - Industry perspectives:
    - https://www.youtube.com/watch?v=utKRZv8PTfc
    - **Learn:** How the system works, what goes wrong
 
-**3. The Pilots Pandemic - Paul Vallone** - Ongoing advocacy:
-   - https://www.youtube.com/@pilotspandemic
-   - **Learn:** Pilot rights, how to protect yourself
+**3. The Pilots Pandemic** - Podcast on pilot mental health, hosted by Emma Laczko:
+   - https://podcasts.apple.com/us/podcast/the-pilots-pandemic/id1552155873
+   - **Listen:** Episode 53, with Paul Valone, author of The HIMS Nightmare: https://podcasts.apple.com/us/podcast/53-paul-valone-author-of-the-hims-nightmare/id1552155873?i=1000580988550
 
 **Then discuss what you learned on [hims-victims.freeforums.net](https://hims-victims.freeforums.net)**
 
@@ -766,12 +765,12 @@ Watch these to understand what you're dealing with:
 
 ## Related Wiki Pages
 
-- [What is HIMS?](What-is-HIMS)
-- [HIMS Timeline](HIMS-Timeline)
-- [HIMS Costs](HIMS-Costs)
-- [Community Resources](Community-Resources)
-- [Legal Rights](Legal-Rights)
-- [FAQ](FAQ)
+- [What is HIMS?](What‐is‐HIMS)
+- [HIMS Timeline](HIMS‐Timeline)
+- [HIMS Costs](HIMS‐Costs)
+- [Community Resources](Community‐Resources)
+- [Legal Rights](Legal‐Rights)
+- [FAQ](https://faahims.rehab/faq.html)
 
 ---
 
@@ -791,7 +790,7 @@ Watch these to understand what you're dealing with:
 **Advocacy:**
 - [pilotsforhimsreform.org](https://pilotsforhimsreform.org) - Reform efforts
 - [karlenepetitt.com](https://karlenepetitt.com) - Aviation safety advocacy
-- [The Pilots Pandemic](https://www.youtube.com/@pilotspandemic) - Pilot rights
+- [The Pilots Pandemic](https://podcasts.apple.com/us/podcast/the-pilots-pandemic/id1552155873) - Podcast on pilot mental health
 
 **Critical Analysis:**
 - [himsnightmare.com](https://himsnightmare.com) - Program issues
